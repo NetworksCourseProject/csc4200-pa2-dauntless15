@@ -32,6 +32,7 @@ other chats/tools before submitting._
 | 3 | Oviya | Asked to update the Makefile to make the check run. | The path correction and Python import-path update. | Kept the self-check's nonzero exit status visible by removing `|| true`; quoted the measurement script path as well. | The self-check ran, but reported execution failures because `transport_etpt.py` raises `NotImplementedError`; this is separate from the path/import issue. |
 | 4 | Oviya | Asked AI to list and format what I used AI for from the chat more succitnely. | I didn't change too much. | I checked it by making sure it matches all my prompts. |
 | 5 | Oviya | Asked AI to give me an ordered list of things I need to do for the project plus finding the files that I need to work on. | I didn't really change or reject anything I just used it to understand the requirements for the project better. | This wasn't something I solely used to understand the project, but rather something to refer back as a quick list instead of perusing through the documents. |
+| 6 | Madeline | Asked for help getting the `make check` and `make measure` to run | I used it's recommendation for finding the path that I needed to properly run those commands | I altered it's path from the generic instructions that it recommended to the specific path I needed | It was checked when I ran the command on the path and it worked properly |
 
 ## 4. Where AI-produced material remains
 
