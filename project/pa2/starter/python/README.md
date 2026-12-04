@@ -2,10 +2,11 @@
 
 **Team:** _each member's full name, GitHub username and course (CSC 4200 or 5200), one per line; a student working alone lists one
 Vidhula Oviya Vasanthan, dauntless15, csc 4200
+Madeline Griffin, maddiecg, CSC 4200
 _
 **Language:** _Python_
 **Our profile:** _30 ___ ms, bottleneck _2000_ kbit/s — the repository owner's (from `etpt_relay.py --show-profile OWNER`)_
-**Submitted commit:** _edd44d83e8f443e3bf14abacc082b9ffb7665d24_
+**Submitted commit:** _74282373d4fdc84f411755ce0d0d34d4734b9055_
 
 ## Build and run
 
@@ -82,6 +83,8 @@ member must still be able to explain every part._
 
 Oviya: I designed and wrote the etpt.py and transport_etpt.py for sending, receiving, timers and connection closing. I also tinkered with the makefile path and the AI-USE and the README. I also ran the make check. I also added the measurments and throughput.
 
+Madeline: I reran measurements to corroborate data. I completed the Evidence, and did the analysis data, calculations, and questions. I also completed the design file and answered most of the questions related to the design.
+
 ## Files
 
 | File | What it is |
@@ -109,3 +112,4 @@ add a line for each member._
 
 **Signed:** _full name_  **Date:** _date_
 **Signed:** _Vidhula Oviya Vasanthan_  **Date:** _12/4/26_
+**Signed:** _Madeline Griffin_  **Date:** _12/4/26_
