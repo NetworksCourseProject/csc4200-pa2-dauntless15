@@ -1,9 +1,11 @@
 # PA2 — ETP-T: a Reliable Transport over UDP
 
-**Team:** _each member's full name, GitHub username and course (CSC 4200 or 5200), one per line; a student working alone lists one_
-**Language:** _C or Python_
-**Our profile:** _one-way delay ___ ms, bottleneck ___ kbit/s — the repository owner's (from `etpt_relay.py --show-profile OWNER`)_
-**Submitted commit:** _the SHA you paste into Canvas_
+**Team:** _each member's full name, GitHub username and course (CSC 4200 or 5200), one per line; a student working alone lists one
+Vidhula Oviya Vasanthan, dauntless15, csc 4200
+_
+**Language:** _Python_
+**Our profile:** _30 ___ ms, bottleneck _2000_ kbit/s — the repository owner's (from `etpt_relay.py --show-profile OWNER`)_
+**Submitted commit:** _edd44d83e8f443e3bf14abacc082b9ffb7665d24_
 
 ## Build and run
 
