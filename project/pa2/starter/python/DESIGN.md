@@ -29,7 +29,10 @@ happen, and in what order. How you tested your checksum before you trusted it._
 1. src/etpt.py lines 119-120
 2. src/etpt.py lines 124-125
 3. src/etpt.py lines 128-146
-4. 
+
+The trasport layer determines the flag, sequence num, acknowledgment num, and payload. It then passses those fields to the ETP codec, which serialze the segment and calculate its checksum. 
+I checked its structure, then checksum, and by the specification. 
+Before trusting, I tested it using valid, corrupted, and malformed segments. I verified that the valid segments could be decoded and the corrupted or invalid stuff was rejected.
 
 ## 3. The sender: window, timer, Go-Back-N
 
@@ -77,3 +80,5 @@ one thing your PA1 code assumed about TCP that ETP-T does differently._
 
 _What did you test beyond `make check`? How? Name one bug your testing found,
 how you found it, and the fix._
+
+When I ran the make check all my tests were failing, and I was really confused, so I went about debugging. I used the test results to debug and look through the code. There I found out that there was a wrong sequence num advancement. The reciever was treating the sequence numbers as byte-based offsets, but it was supposed to be segment based. I found this our by comparing acknowledgment numbers from the testing with what i was supposed to be seeing. I fixed it by changing the sequence number logic.
